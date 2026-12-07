@@ -1,0 +1,8 @@
+{
+  "name": "VoucherPrint Studio",
+  "description": "Generate print-ready Wi-Fi voucher slip sheets, thermal receipts, and packaged PDF bundles from CSV ticket rolls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
